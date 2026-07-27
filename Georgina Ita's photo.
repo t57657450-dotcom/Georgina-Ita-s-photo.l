@@ -1,0 +1,13 @@
+<a href="https://eitaa.com/RexChannel" target="_blank">
+  <button style="
+    background:#00bcd4;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:12px;
+    cursor:pointer;
+  ">
+    📢 عضویت در کانال رکس
+  </button>
+</a>
